@@ -1,0 +1,105 @@
+# ----------------------------------------
+# Python Bytecode
+# ----------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ----------------------------------------
+# Virtual Environments
+# ----------------------------------------
+env/
+venv/
+.venv/
+
+# ----------------------------------------
+# Distribution / Packaging
+# ----------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# ----------------------------------------
+# Installer logs
+# ----------------------------------------
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ----------------------------------------
+# Test / Coverage / Pytest
+# ----------------------------------------
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+.tox/
+.nox/
+.hypothesis/
+nosetests.xml
+coverage.xml
+*,cover
+htmlcov/
+
+# ----------------------------------------
+# Jupyter Notebook
+# ----------------------------------------
+.ipynb_checkpoints
+
+# ----------------------------------------
+# Environments / Credentials
+# ----------------------------------------
+.env
+.env.*
+.venv/
+.envrc
+
+# ----------------------------------------
+# IDE / Editor Settings
+# ----------------------------------------
+# VSCode
+.vscode/
+.vscode-test/
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# ----------------------------------------
+# OS-specific files
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------------------
+# Django / Flask / Database
+# ----------------------------------------
+*.sqlite3
+local_settings.py
+instance/
+.webassets-cache
+
+# ----------------------------------------
+# Logs and Runtime Files
+# ----------------------------------------
+# All log files
+*.log
+logs/
+logs/*
+**/logs/
+**/logs/*
+
+# Specific log files
+app.log
+logs/app.log
+../logs/app.log
+
+# Runtime files
+*.pid
+*.sock
+*.tmp
